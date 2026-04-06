@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/ShivamDandekar10/first/static/css/main.f855e6bc.css",
+    "main.js": "/ShivamDandekar10/first/static/js/main.e48706b6.js",
+    "static/js/453.c4d8d2df.chunk.js": "/ShivamDandekar10/first/static/js/453.c4d8d2df.chunk.js",
+    "static/media/logo.svg": "/ShivamDandekar10/first/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/ShivamDandekar10/first/index.html",
+    "main.f855e6bc.css.map": "/ShivamDandekar10/first/static/css/main.f855e6bc.css.map",
+    "main.e48706b6.js.map": "/ShivamDandekar10/first/static/js/main.e48706b6.js.map",
+    "453.c4d8d2df.chunk.js.map": "/ShivamDandekar10/first/static/js/453.c4d8d2df.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.e48706b6.js"
+  ]
+}
